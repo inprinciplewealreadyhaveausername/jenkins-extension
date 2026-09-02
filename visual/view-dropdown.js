@@ -10,7 +10,7 @@
 (function () {
   "use strict";
 
-  var THRESHOLD = 8;          // minimum number of views before switching to a dropdown
+  var THRESHOLD = 18;          // minimum number of views before switching to a dropdown
   var GROUP_SEPARATOR = "/";  // names like "release/26.30" get grouped by first segment
 
   function injectCss() {
